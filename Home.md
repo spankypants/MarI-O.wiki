@@ -1,6 +1,7 @@
 MarI/O is a neural net evolves to learns to play video games, currently Super Mario Brothers (NES) and Super Mario World (SNES). It runs via the Bizhawk emulator, using the programming language Lua. Get Bizhawk from here: [http://tasvideos.org/BizHawk/ReleaseHistory.html](http://tasvideos.org/BizHawk/ReleaseHistory.html), more information on the emulator from here: [http://tasvideos.org/BizHawk.html](http://tasvideos.org/BizHawk.html)
 
-MarI/O video on youtube: (
+MarI/O video on youtube: [https://www.youtube.com/watch?v=qv6UVOQ0F44](https://www.youtube.com/watch?v=qv6UVOQ0F44)
+
 MarI/O stream on twitch.tv [http://www.twitch.tv/thecodingboy](http://www.twitch.tv/thecodingboy)
 
 
